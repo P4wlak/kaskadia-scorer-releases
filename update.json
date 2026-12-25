@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 12,
-  "versionName": "0.9.3-dev",
-  "notes": "Pierwsza oficjalna wersja testowa",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.3/Kaskadia-Scorer.apk",
+  "versionCode": 13,
+  "versionName": "0.9.4-dev",
+  "notes": "Test aktualizacji aplikacji",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.4/Kaskadia-Scorer.apk",
   "sizeBytes": 145175210,
-  "sha256": "7c11374ad15abfa207f56e68fbdb54ab42af5c036de3508e044189d5e9db242e",
+  "sha256": "c7df5f963ebba2ba1366e63f3e856c3c5e128bbf3a6e75806b076017a62e2e2c",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
