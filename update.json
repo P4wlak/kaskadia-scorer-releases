@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 15,
-  "versionName": "0.9.6-dev",
-  "notes": "Ujednolicenie skanowania aparatem i importu zdjec",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.6/Kaskadia-Scorer.apk",
-  "sizeBytes": 145176758,
-  "sha256": "853e60296869b6b314de1ba083ba64e2c0dc334f0b763ecb02306f5f34d18242",
+  "versionCode": 16,
+  "versionName": "0.9.7-dev",
+  "notes": "Poprawa rozpoznawania siedlisk",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.7/Kaskadia-Scorer.apk",
+  "sizeBytes": 145178570,
+  "sha256": "d0b50a2c19ff1dc80d974dc0bc1da7f20a8e748811d571ee464325ad10242144",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
