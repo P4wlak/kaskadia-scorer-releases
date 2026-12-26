@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 13,
-  "versionName": "0.9.4-dev",
-  "notes": "Test aktualizacji aplikacji",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.4/Kaskadia-Scorer.apk",
-  "sizeBytes": 145175210,
-  "sha256": "c7df5f963ebba2ba1366e63f3e856c3c5e128bbf3a6e75806b076017a62e2e2c",
+  "versionCode": 14,
+  "versionName": "0.9.5-dev",
+  "notes": "Poprawa skanera planszy i zetonow",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.5/Kaskadia-Scorer.apk",
+  "sizeBytes": 145176254,
+  "sha256": "ca98a51c0467be1a938314706e8117bee9dc19f5ba0d3580e52e4a7c44690eaf",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
