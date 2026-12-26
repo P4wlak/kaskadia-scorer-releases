@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 17,
-  "versionName": "0.9.8-dev",
-  "notes": "Rozpoznawanie tekstury siedlisk",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.8/Kaskadia-Scorer.apk",
-  "sizeBytes": 145179166,
-  "sha256": "e2e54c42c5472ffe70f35bfba09358ebc93d95a6215421559ba06584b2d54335",
+  "versionCode": 18,
+  "versionName": "0.9.9-dev",
+  "notes": "Rozpoznawanie znacznikow plytek jednosiedliskowych",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.9/Kaskadia-Scorer.apk",
+  "sizeBytes": 145180894,
+  "sha256": "1dbe696b78fe66e1d0ee5189d2b2d7ffd7b9fd554b668cc1275bbf062cbe672f",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
