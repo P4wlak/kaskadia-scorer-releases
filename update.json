@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 19,
-  "versionName": "0.9.10-dev",
-  "notes": "Dopasowanie granic plytek i oznaczenia trojkatow",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.10/Kaskadia-Scorer.apk",
-  "sizeBytes": 145182530,
-  "sha256": "413bd8534618434dfa52be3b6c0f8fb042ddbacd2697ed4a148e154be42d37df",
+  "versionCode": 20,
+  "versionName": "0.9.11-dev",
+  "notes": "Odzyskiwanie brakujacych pol i diagnostyka skanera",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.11/Kaskadia-Scorer.apk",
+  "sizeBytes": 145184402,
+  "sha256": "3a1ce8ea87c9799a9b286c79e581472c4a062825703b828daecea364e4b79777",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
