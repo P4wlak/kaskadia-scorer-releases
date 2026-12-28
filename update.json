@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 20,
-  "versionName": "0.9.11-dev",
-  "notes": "Odzyskiwanie brakujacych pol i diagnostyka skanera",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.11/Kaskadia-Scorer.apk",
-  "sizeBytes": 145184402,
-  "sha256": "3a1ce8ea87c9799a9b286c79e581472c4a062825703b828daecea364e4b79777",
+  "versionCode": 21,
+  "versionName": "0.9.12-dev",
+  "notes": "Poprawki na podstawie diagnostyki telefonu",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.12/Kaskadia-Scorer.apk",
+  "sizeBytes": 145185218,
+  "sha256": "592f07974341ab7c7c59ac9cf415778556c7795c677c62533cd088ba2c27c80d",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
