@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 23,
-  "versionName": "0.9.14-dev",
-  "notes": "Korekcja perspektywy rozpoznawania siedlisk",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.14/Kaskadia-Scorer.apk",
-  "sizeBytes": 145187166,
-  "sha256": "596c3f1303b6360803baf5b826199f8d9b326c8541e591d88a5d5c76a697f790",
+  "versionCode": 24,
+  "versionName": "0.9.15-dev",
+  "notes": "Stabilizacja korekcji perspektywy",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.15/Kaskadia-Scorer.apk",
+  "sizeBytes": 145187738,
+  "sha256": "9ac55148f62967dbac2c9aa3deecaf17f2b56bd8996865b0d12044efb813b8a8",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
