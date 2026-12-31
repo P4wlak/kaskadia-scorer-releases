@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "packageName": "pl.kaskadia.scorer",
-  "versionCode": 21,
-  "versionName": "0.9.12-dev",
-  "notes": "Poprawki na podstawie diagnostyki telefonu",
-  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.12/Kaskadia-Scorer.apk",
-  "sizeBytes": 145185218,
-  "sha256": "592f07974341ab7c7c59ac9cf415778556c7795c677c62533cd088ba2c27c80d",
+  "versionCode": 22,
+  "versionName": "0.9.13-dev",
+  "notes": "Odzyskiwanie plytek na podstawie rzeczywistych granic",
+  "apkUrl": "https://github.com/P4wlak/kaskadia-scorer-releases/releases/download/v0.9.13/Kaskadia-Scorer.apk",
+  "sizeBytes": 145185786,
+  "sha256": "e08dca8bc2295dc1eecd005a906b1079632950fa0859fcbf92d0da80788c229b",
   "signerSha256": "e62f4e72bea1bd17c1e41597b1daa147b6dda8c97252a948044595fb31570dc8"
 }
